@@ -1,7 +1,7 @@
-#Invoice Desk – Billing & Invoice Management System
+# Invoice Desk – Billing & Invoice Management System
 A modern, shopping-style billing and invoice management website that allows users to browse products and services, add items to a cart, enter customer details, and automatically generate professional invoices.
 
-##✨ Features
+## ✨ Features
 1. Product Catalog
 Shopping-style product and service cards.
 Search products and services.
