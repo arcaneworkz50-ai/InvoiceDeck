@@ -48,17 +48,15 @@ Desktop-friendly interface.
 Tablet compatibility.
 Mobile-responsive layout.
 Modern UI with smooth interactions.
-🛠️ Technologies Used
-
-Technology	Purpose
-HTML5	Website structure
-CSS3	Styling and responsive design
-JavaScript	Website functionality
-Local Storage	Browser-side data storage
-jsPDF	PDF generation
-jsPDF-AutoTable	PDF invoice tables
-Live Server	Local development and preview
-📁 Project Structure
+## 🛠️ Technologies Used                        Technology	Purpose
+HTML5	                                         Website structure
+CSS3	                                         Styling and responsive design
+JavaScript                                   	 Website functionality
+Local Storage	                                 Browser-side data storage
+jsPDF	                                         PDF generation
+jsPDF-AutoTable	                               PDF invoice tables
+Live Server	                                   Local development and preview
+## 📁 Project Structure
 
 text
 Invoice-Desk/
@@ -67,7 +65,7 @@ Invoice-Desk/
 ├── style.css
 ├── script.js
 └── README.md
-🚀 How to Run the Project
+## 🚀 How to Run the Project
 Step 1: Download or Clone
 Download the project files or clone the repository.
 
@@ -86,18 +84,18 @@ Right-click inside the editor.
 Select Open with Live Server.
 The website will open in your default browser.
 
-🧭 Website Navigation
+## 🧭 Website Navigation
 The application follows a three-step billing workflow:
 
 Catalog – Browse products and services and add them to the cart.
 Additional Details – Enter business and customer information.
 Billing – Preview, generate, print and download invoices.
-💾 Data Storage
+## 💾 Data Storage
 The current application uses browser Local Storage to save invoice information.
 
 Note: Data is stored locally in the browser. Clearing browser data or switching devices may result in data loss. A backend database is recommended for a production application.
 
-🔮 Future Enhancements
+## 🔮 Future Enhancements
 Business dashboard and revenue analytics.
 Customer management system.
 Product and inventory management.
@@ -107,7 +105,7 @@ Light and dark themes.
 Email and WhatsApp invoice sharing.
 User authentication.
 Cloud database integration.
-🎯 Project Objective
+## 🎯 Project Objective
 The main objective of Invoice Desk is to simplify the billing process by combining an ecommerce-style product selection experience with automated invoice generation.
 
 It aims to provide a simple, efficient and user-friendly platform for businesses, freelancers and service providers to manage their billing activities.
